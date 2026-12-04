@@ -90,6 +90,7 @@ class Alisher:
 | 🧩 [xpinn-material-interface](https://github.com/AlisherKshtykenov/xpinn-material-interface) | One network per rock layer, glued by displacement and stress continuity: how hard to enforce it, and do Fourier features help? | **0.29%** error, Fourier scale matters |
 | 🎮 [gymnasium-rl-benchmark](https://github.com/AlisherKshtykenov/gymnasium-rl-benchmark) | Which RL algorithm solves control tasks reliably, and at what sample cost? | LunarLander **261**, own Deep CEM and REINFORCE |
 | 📋 [tabular-ml-studies](https://github.com/AlisherKshtykenov/tabular-ml-studies) | RF vs SVM with error costs, an MLP in pure NumPy, PLE nets vs gradient boosting | bootstrap-tested choices |
+| 🚚 [transportation-problem-solver](https://github.com/AlisherKshtykenov/transportation-problem-solver) | How far is a quick initial plan from the optimum, and does the method of potentials get there? | 18/18 optima match LP (HiGHS) |
 | 🏀 [nba-elo-eda](https://github.com/AlisherKshtykenov/nba-elo-eda) | 60 years of NBA games: stratification, confounding, χ², PCA | 4-part EDA |
 
 <details>
