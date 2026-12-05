@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="280" viewBox="0 0 880 280">
+
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b5612a" stop-opacity=".45"/><stop offset="1" stop-color="#b5612a" stop-opacity="0"/></linearGradient></defs>
+<rect x=".5" y=".5" width="879" height="279" rx="10" fill="#ffffff" stroke="#d0d7de"/>
+<text x="440.0" y="26" text-anchor="middle" fill="#24292f" style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;font-size:15px;font-weight:600">Contributions in the last 30 days · 93</text>
+<line x1="52" y1="236.0" x2="860" y2="236.0" stroke="#d0d7de" stroke-dasharray="0"/>
+<text x="42" y="240.0" text-anchor="end" fill="#57606a" style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;font-size:11px">0</text>
+<line x1="52" y1="197.6" x2="860" y2="197.6" stroke="#d0d7de" stroke-dasharray="3 4"/>
+<text x="42" y="201.6" text-anchor="end" fill="#57606a" style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;font-size:11px">4</text>
+<line x1="52" y1="159.2" x2="860" y2="159.2" stroke="#d0d7de" stroke-dasharray="3 4"/>
+<text x="42" y="163.2" text-anchor="end" fill="#57606a" style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;font-size:11px">8</text>
+<line x1="52" y1="120.8" x2="860" y2="120.8" stroke="#d0d7de" stroke-dasharray="3 4"/>
+<text x="42" y="124.8" text-anchor="end" fill="#57606a" style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;font-size:11px">12</text>
+<line x1="52" y1="82.4" x2="860" y2="82.4" stroke="#d0d7de" stroke-dasharray="3 4"/>
+<text x="42" y="86.4" text-anchor="end" fill="#57606a" style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;font-size:11px">16</text>
+<line x1="52" y1="44.0" x2="860" y2="44.0" stroke="#d0d7de" stroke-dasharray="3 4"/>
+<text x="42" y="48.0" text-anchor="end" fill="#57606a" style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;font-size:11px">20</text>
+<text x="52.0" y="256" text-anchor="middle" fill="#57606a" style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;font-size:11px">7</text>
+<text x="107.7" y="256" text-anchor="middle" fill="#57606a" style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;font-size:11px">9</text>
+<text x="163.4" y="256" text-anchor="middle" fill="#57606a" style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;font-size:11px">11</text>
+<text x="219.2" y="256" text-anchor="middle" fill="#57606a" style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;font-size:11px">13</text>
+<text x="274.9" y="256" text-anchor="middle" fill="#57606a" style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;font-size:11px">15</text>
+<text x="330.6" y="256" text-anchor="middle" fill="#57606a" style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;font-size:11px">17</text>
+<text x="386.3" y="256" text-anchor="middle" fill="#57606a" style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;font-size:11px">19</text>
+<text x="442.1" y="256" text-anchor="middle" fill="#57606a" style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;font-size:11px">21</text>
+<text x="497.8" y="256" text-anchor="middle" fill="#57606a" style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;font-size:11px">23</text>
+<text x="553.5" y="256" text-anchor="middle" fill="#57606a" style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;font-size:11px">25</text>
+<text x="609.2" y="256" text-anchor="middle" fill="#57606a" style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;font-size:11px">27</text>
+<text x="665.0" y="256" text-anchor="middle" fill="#57606a" style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;font-size:11px">29</text>
+<text x="720.7" y="256" text-anchor="middle" fill="#57606a" style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;font-size:11px">1</text>
+<text x="776.4" y="256" text-anchor="middle" fill="#57606a" style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;font-size:11px">3</text>
+<text x="832.1" y="256" text-anchor="middle" fill="#57606a" style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;font-size:11px">5</text>
+<text x="860.0" y="256" text-anchor="middle" fill="#57606a" style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;font-size:11px">6</text>
+<path d="M52.0,236.0 C56.6,234.4 70.6,232.8 79.9,226.4 C89.1,220.0 98.4,204.0 107.7,197.6 C117.0,191.2 126.3,181.6 135.6,188.0 C144.9,194.4 154.2,229.6 163.4,236.0 C172.7,236.0 182.0,234.4 191.3,226.4 C200.6,218.4 209.9,204.0 219.2,188.0 C228.5,172.0 237.7,125.6 247.0,130.4 C256.3,135.2 265.6,202.4 274.9,216.8 C284.2,231.2 293.5,215.2 302.8,216.8 C312.0,218.4 321.3,224.8 330.6,226.4 C339.9,228.0 349.2,226.4 358.5,226.4 C367.8,226.4 377.1,231.2 386.3,226.4 C395.6,221.6 404.9,200.8 414.2,197.6 C423.5,194.4 432.8,205.6 442.1,207.2 C451.4,208.8 460.6,204.0 469.9,207.2 C479.2,210.4 488.5,224.8 497.8,226.4 C507.1,228.0 516.4,232.8 525.7,216.8 C534.9,200.8 544.2,143.2 553.5,130.4 C562.8,117.6 572.1,148.0 581.4,140.0 C590.7,132.0 600.0,76.0 609.2,82.4 C618.5,88.8 627.8,152.8 637.1,178.4 C646.4,204.0 655.7,226.4 665.0,236.0 C674.3,236.0 683.5,236.0 692.8,236.0 C702.1,236.0 711.4,236.0 720.7,236.0 C730.0,236.0 739.3,236.0 748.6,236.0 C757.8,236.0 767.1,236.0 776.4,236.0 C785.7,231.2 795.0,207.2 804.3,207.2 C813.6,207.2 822.9,231.2 832.1,236.0 C841.4,236.0 855.4,236.0 860.0,236.0 L860.0,236 L52.0,236 Z" fill="url(#g)"/>
+<path class="l" d="M52.0,236.0 C56.6,234.4 70.6,232.8 79.9,226.4 C89.1,220.0 98.4,204.0 107.7,197.6 C117.0,191.2 126.3,181.6 135.6,188.0 C144.9,194.4 154.2,229.6 163.4,236.0 C172.7,236.0 182.0,234.4 191.3,226.4 C200.6,218.4 209.9,204.0 219.2,188.0 C228.5,172.0 237.7,125.6 247.0,130.4 C256.3,135.2 265.6,202.4 274.9,216.8 C284.2,231.2 293.5,215.2 302.8,216.8 C312.0,218.4 321.3,224.8 330.6,226.4 C339.9,228.0 349.2,226.4 358.5,226.4 C367.8,226.4 377.1,231.2 386.3,226.4 C395.6,221.6 404.9,200.8 414.2,197.6 C423.5,194.4 432.8,205.6 442.1,207.2 C451.4,208.8 460.6,204.0 469.9,207.2 C479.2,210.4 488.5,224.8 497.8,226.4 C507.1,228.0 516.4,232.8 525.7,216.8 C534.9,200.8 544.2,143.2 553.5,130.4 C562.8,117.6 572.1,148.0 581.4,140.0 C590.7,132.0 600.0,76.0 609.2,82.4 C618.5,88.8 627.8,152.8 637.1,178.4 C646.4,204.0 655.7,226.4 665.0,236.0 C674.3,236.0 683.5,236.0 692.8,236.0 C702.1,236.0 711.4,236.0 720.7,236.0 C730.0,236.0 739.3,236.0 748.6,236.0 C757.8,236.0 767.1,236.0 776.4,236.0 C785.7,231.2 795.0,207.2 804.3,207.2 C813.6,207.2 822.9,231.2 832.1,236.0 C841.4,236.0 855.4,236.0 860.0,236.0" fill="none" stroke="#b5612a" stroke-width="2.5"/>
+<circle cx="52.0" cy="236.0" r="3.5" fill="#ffffff" stroke="#b5612a" stroke-width="2"><title>0 on 2026-11-07</title></circle>
+<circle cx="79.9" cy="226.4" r="3.5" fill="#ffffff" stroke="#b5612a" stroke-width="2"><title>1 on 2026-11-08</title></circle>
+<circle cx="107.7" cy="197.6" r="3.5" fill="#ffffff" stroke="#b5612a" stroke-width="2"><title>4 on 2026-11-09</title></circle>
+<circle cx="135.6" cy="188.0" r="3.5" fill="#ffffff" stroke="#b5612a" stroke-width="2"><title>5 on 2026-11-10</title></circle>
+<circle cx="163.4" cy="236.0" r="3.5" fill="#ffffff" stroke="#b5612a" stroke-width="2"><title>0 on 2026-11-11</title></circle>
+<circle cx="191.3" cy="226.4" r="3.5" fill="#ffffff" stroke="#b5612a" stroke-width="2"><title>1 on 2026-11-12</title></circle>
+<circle cx="219.2" cy="188.0" r="3.5" fill="#ffffff" stroke="#b5612a" stroke-width="2"><title>5 on 2026-11-13</title></circle>
+<circle cx="247.0" cy="130.4" r="3.5" fill="#ffffff" stroke="#b5612a" stroke-width="2"><title>11 on 2026-11-14</title></circle>
+<circle cx="274.9" cy="216.8" r="3.5" fill="#ffffff" stroke="#b5612a" stroke-width="2"><title>2 on 2026-11-15</title></circle>
+<circle cx="302.8" cy="216.8" r="3.5" fill="#ffffff" stroke="#b5612a" stroke-width="2"><title>2 on 2026-11-16</title></circle>
+<circle cx="330.6" cy="226.4" r="3.5" fill="#ffffff" stroke="#b5612a" stroke-width="2"><title>1 on 2026-11-17</title></circle>
+<circle cx="358.5" cy="226.4" r="3.5" fill="#ffffff" stroke="#b5612a" stroke-width="2"><title>1 on 2026-11-18</title></circle>
+<circle cx="386.3" cy="226.4" r="3.5" fill="#ffffff" stroke="#b5612a" stroke-width="2"><title>1 on 2026-11-19</title></circle>
+<circle cx="414.2" cy="197.6" r="3.5" fill="#ffffff" stroke="#b5612a" stroke-width="2"><title>4 on 2026-11-20</title></circle>
+<circle cx="442.1" cy="207.2" r="3.5" fill="#ffffff" stroke="#b5612a" stroke-width="2"><title>3 on 2026-11-21</title></circle>
+<circle cx="469.9" cy="207.2" r="3.5" fill="#ffffff" stroke="#b5612a" stroke-width="2"><title>3 on 2026-11-22</title></circle>
+<circle cx="497.8" cy="226.4" r="3.5" fill="#ffffff" stroke="#b5612a" stroke-width="2"><title>1 on 2026-11-23</title></circle>
+<circle cx="525.7" cy="216.8" r="3.5" fill="#ffffff" stroke="#b5612a" stroke-width="2"><title>2 on 2026-11-24</title></circle>
+<circle cx="553.5" cy="130.4" r="3.5" fill="#ffffff" stroke="#b5612a" stroke-width="2"><title>11 on 2026-11-25</title></circle>
+<circle cx="581.4" cy="140.0" r="3.5" fill="#ffffff" stroke="#b5612a" stroke-width="2"><title>10 on 2026-11-26</title></circle>
+<circle cx="609.2" cy="82.4" r="3.5" fill="#ffffff" stroke="#b5612a" stroke-width="2"><title>16 on 2026-11-27</title></circle>
+<circle cx="637.1" cy="178.4" r="3.5" fill="#ffffff" stroke="#b5612a" stroke-width="2"><title>6 on 2026-11-28</title></circle>
+<circle cx="665.0" cy="236.0" r="3.5" fill="#ffffff" stroke="#b5612a" stroke-width="2"><title>0 on 2026-11-29</title></circle>
+<circle cx="692.8" cy="236.0" r="3.5" fill="#ffffff" stroke="#b5612a" stroke-width="2"><title>0 on 2026-11-30</title></circle>
+<circle cx="720.7" cy="236.0" r="3.5" fill="#ffffff" stroke="#b5612a" stroke-width="2"><title>0 on 2026-12-01</title></circle>
+<circle cx="748.6" cy="236.0" r="3.5" fill="#ffffff" stroke="#b5612a" stroke-width="2"><title>0 on 2026-12-02</title></circle>
+<circle cx="776.4" cy="236.0" r="3.5" fill="#ffffff" stroke="#b5612a" stroke-width="2"><title>0 on 2026-12-03</title></circle>
+<circle cx="804.3" cy="207.2" r="3.5" fill="#ffffff" stroke="#b5612a" stroke-width="2"><title>3 on 2026-12-04</title></circle>
+<circle cx="832.1" cy="236.0" r="3.5" fill="#ffffff" stroke="#b5612a" stroke-width="2"><title>0 on 2026-12-05</title></circle>
+<circle cx="860.0" cy="236.0" r="3.5" fill="#ffffff" stroke="#b5612a" stroke-width="2"><title>0 on 2026-12-06</title></circle>
+</svg>
