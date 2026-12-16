@@ -86,6 +86,7 @@ class Alisher:
 | ✨ [cifar10-image-denoising](https://github.com/AlisherKshtykenov/cifar10-image-denoising) | Autoencoders, U-Net or DnCNN: what actually removes noise, and which idea matters? | **28.45 dB** PSNR, skips worth **+2.8 dB** |
 | 🎯 [instance-segmentation-benchmark](https://github.com/AlisherKshtykenov/instance-segmentation-benchmark) | Two-stage or one-stage segmentation, and when? | AP **50.3** vs **28 FPS** |
 | 🌡️ [pinn-heat-equation](https://github.com/AlisherKshtykenov/pinn-heat-equation) | Forward PINN vs finite differences, and an inverse PINN that recovers an unknown coefficient | α recovered to **0.004%** |
+| 🔥 [pinn-poisson-hard-constraints](https://github.com/AlisherKshtykenov/pinn-poisson-hard-constraints) | Does building the boundary condition into the network beat penalising it? | error **7.4e-4** vs **9.5e-2** |
 | 🌊 [pinn-viscoacoustic-wave](https://github.com/AlisherKshtykenov/pinn-viscoacoustic-wave) | 2D wave equation in a depth-dependent medium: what does dropping the coefficient-gradient terms cost? | **2.4%** vs **7.9%** error |
 | 🧩 [xpinn-material-interface](https://github.com/AlisherKshtykenov/xpinn-material-interface) | One network per rock layer, glued by displacement and stress continuity: how hard to enforce it, and do Fourier features help? | **0.29%** error, Fourier scale matters |
 | 🎮 [gymnasium-rl-benchmark](https://github.com/AlisherKshtykenov/gymnasium-rl-benchmark) | Which RL algorithm solves control tasks reliably, and at what sample cost? | LunarLander **261**, own Deep CEM and REINFORCE |
